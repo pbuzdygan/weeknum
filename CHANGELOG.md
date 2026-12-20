@@ -1,5 +1,17 @@
 # Changelog
 
+## 2.1.1
+
+### Security
+
+- Updated the bundled PySide6 and Qt libraries to 6.12.1, which includes the Qt Network fix for CVE-2026-116337.
+- Updated the Windows executable build to use PyInstaller 6.22.3, which includes the one-file bootloader fix for GHSA-9fxf-4qw3-ghmr.
+- Updated the Windows build dependency setuptools to 84.2.1 to address GHSA-xmj3-9gf7-h52w.
+
+### Build and CI
+
+- Limited Qt dependencies to PySide6 Essentials. Refreshed the hash-locked Windows dependencies and updated pip and the GitHub Actions used for builds, audits, and artifact attestation.
+
 ## 2.1.0
 
 New feature:
